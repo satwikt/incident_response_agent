@@ -4,7 +4,7 @@
 
 An AI on-call teammate. It watches a microservice stack, opens incidents on its own, finds the root cause, and **remembers which fixes worked or failed**, so a repeat of a known problem is checked against memory first and handled by a smaller, cheaper model.
 
-- **Live demo:** https://34-30-44-247.sslip.io/ (chat) · [dashboard](https://34-30-44-247.sslip.io/dashboard) · [faults deck](https://34-30-44-247.sslip.io:8443/faults) (needs the demo key below)
+- **Live demo:** https://34-27-101-4.sslip.io/ (chat) · [dashboard](https://34-27-101-4.sslip.io/dashboard) · [faults deck](https://34-27-101-4.sslip.io:8443/faults) (needs the demo key below)
 - **Video (<3 min):** https://youtu.be/s0BdthyU7To
 - **What changed in the Submission Period:** [docs/WHAT_CHANGED.md](docs/WHAT_CHANGED.md)
 - **License:** see [LICENSE](LICENSE)
@@ -78,8 +78,8 @@ Stack: frontend, catalog, checkout, Postgres, Prometheus, Tempo, Loki, Grafana, 
 ## Test it as a judge (about 5 minutes)
 Hosted demo, nothing to install. Full local checklist: [docs/DEMO_TEST_FLOW.md](docs/DEMO_TEST_FLOW.md).
 
-- Chat: https://34-30-44-247.sslip.io/ · Dashboard: https://34-30-44-247.sslip.io/dashboard
-- Shop and faults deck: https://34-30-44-247.sslip.io:8443/ and https://34-30-44-247.sslip.io:8443/faults
+- Chat: https://34-27-101-4.sslip.io/ · Dashboard: https://34-27-101-4.sslip.io/dashboard
+- Shop and faults deck: https://34-27-101-4.sslip.io:8443/ and https://34-27-101-4.sslip.io:8443/faults
 - Demo key (asked when you change a fault :`0d4a15059f680ff251b8e25c6caec84a7fdc0ed65e9687a8`
 
 1. Open the faults deck, enter the demo key, enable **Payment Failure**.
