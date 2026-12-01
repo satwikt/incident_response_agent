@@ -9,6 +9,12 @@ An AI on-call teammate. It watches a microservice stack, opens incidents on its 
 - **What changed in the Submission Period:** [docs/WHAT_CHANGED.md](docs/WHAT_CHANGED.md)
 - **License:** see [LICENSE](LICENSE)
 
+> **Note on demo URLs:** Only the server's IP address changed. The hosted demo
+> runs on the same Google Cloud VM and the same code as at submission. The VM
+> was stopped for a while to avoid idle cloud charges, and restarting it gave
+> it a new IP. The current URL is https://34-27-101-4.sslip.io/. Links using
+> the old address `34-30-44-247.sslip.io` no longer work.
+
 ## Why it matters
 Teams cutting observability and on-call cost still need fast RCA. Most AI SRE tools start from zero every incident. This one keeps episodic memory (Hindsight), so a repeat incident is verified with one short model call instead of a multi-call investigation (in our benchmark run: 1 call and about 470 tokens against 4 calls and about 24,500 tokens for a new incident; single run, see [Benchmark](#benchmark)).
 
